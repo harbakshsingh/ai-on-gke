@@ -1,4 +1,4 @@
-ray==2.7.1
+ray==2.49.2
 ray[client]==2.7.1
 spacy==3.7.4
 google-cloud-storage==2.16.0
